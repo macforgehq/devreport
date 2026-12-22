@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Status** | Beta — v0.1.0 |
-| **Repo** | <https://github.com/Sollama123/devreport> (public) |
-| **Owner** | [@Sollama123](https://github.com/Sollama123) |
+| **Repo** | <https://github.com/macforgehq/devreport> (public) |
+| **Owner** | [@macforgehq](https://github.com/macforgehq) |
 | **Created** | 2026-12-11 |
 | **Stack** | Python 3.9+ · standard library only · SwiftUI `MenuBarExtra` planned |
 | **License** | MIT |
@@ -665,7 +665,7 @@ The JSON shape is intended to be the **contract** for the v1 menu-bar app.
 ### 15.2 Run from source
 
 ```sh
-git clone https://github.com/Sollama123/devreport.git
+git clone https://github.com/macforgehq/devreport.git
 cd devreport
 python3 -m devreport
 ```
