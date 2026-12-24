@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Status** | Beta — v0.1.0 |
-| **Repo** | <https://github.com/macforgehq/devreport> (public) |
-| **Owner** | [@macforgehq](https://github.com/macforgehq) |
+| **Repo** | <https://github.com/macshed/devreport> (public) |
+| **Owner** | [@macshed](https://github.com/macshed) |
 | **Created** | 2026-12-11 |
 | **Stack** | Python 3.9+ · standard library only · SwiftUI `MenuBarExtra` planned |
 | **License** | MIT |
@@ -665,7 +665,7 @@ The JSON shape is intended to be the **contract** for the v1 menu-bar app.
 ### 15.2 Run from source
 
 ```sh
-git clone https://github.com/macforgehq/devreport.git
+git clone https://github.com/macshed/devreport.git
 cd devreport
 python3 -m devreport
 ```
